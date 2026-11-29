@@ -1,0 +1,1001 @@
+{
+  "project": "Route SaaS \u00b7 Example",
+  "demo": true,
+  "scope": {
+    "commit": "synthetic-demo",
+    "environment": "Illustrative staging",
+    "authorization": "Synthetic example only; no live target.",
+    "limitations": [
+      "Illustrative values, not observations from Melhor Rota.",
+      "Some controls intentionally untested."
+    ]
+  },
+  "tests": [
+    {
+      "id": "ARCH-01",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "ARCH-02",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check ARCH-02 satisfied its expected assertion."
+    },
+    {
+      "id": "ARCH-03",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check ARCH-03 satisfied its expected assertion."
+    },
+    {
+      "id": "ARCH-04",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check ARCH-04 satisfied its expected assertion."
+    },
+    {
+      "id": "ARCH-05",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check ARCH-05 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-01",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "INJ-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-02 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-03",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-03 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-04 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-05 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-06",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "INJ-07",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-07 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-08",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-08 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-09",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-09 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-10",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-10 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-11",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "INJ-12",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-12 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-13",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-13 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-14",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-14 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-15",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-15 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-16",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "INJ-17",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-17 satisfied its expected assertion."
+    },
+    {
+      "id": "INJ-18",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INJ-18 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-01",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check AUTH-01 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AUTH-02 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-03",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "AUTH-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AUTH-04 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AUTH-05 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-06",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AUTH-06 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-07",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AUTH-07 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-08",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "AUTH-09",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AUTH-09 satisfied its expected assertion."
+    },
+    {
+      "id": "AUTH-10",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check AUTH-10 satisfied its expected assertion."
+    },
+    {
+      "id": "AC-01",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AC-01 satisfied its expected assertion."
+    },
+    {
+      "id": "AC-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AC-02 satisfied its expected assertion."
+    },
+    {
+      "id": "AC-03",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "AC-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AC-04 satisfied its expected assertion."
+    },
+    {
+      "id": "AC-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AC-05 satisfied its expected assertion."
+    },
+    {
+      "id": "AC-06",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AC-06 satisfied its expected assertion."
+    },
+    {
+      "id": "AC-07",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AC-07 satisfied its expected assertion."
+    },
+    {
+      "id": "AC-08",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "AC-09",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AC-09 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-01",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check SESS-01 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check SESS-02 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-03",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check SESS-03 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-04",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "SESS-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check SESS-05 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-06",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check SESS-06 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-07",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check SESS-07 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-08",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check SESS-08 satisfied its expected assertion."
+    },
+    {
+      "id": "SESS-09",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "API-01",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-01 satisfied its expected assertion."
+    },
+    {
+      "id": "API-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-02 satisfied its expected assertion."
+    },
+    {
+      "id": "API-03",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-03 satisfied its expected assertion."
+    },
+    {
+      "id": "API-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-04 satisfied its expected assertion."
+    },
+    {
+      "id": "API-05",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "API-06",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check API-06 satisfied its expected assertion."
+    },
+    {
+      "id": "API-07",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-07 satisfied its expected assertion."
+    },
+    {
+      "id": "API-08",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-08 satisfied its expected assertion."
+    },
+    {
+      "id": "API-09",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-09 satisfied its expected assertion."
+    },
+    {
+      "id": "API-10",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "API-11",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check API-11 satisfied its expected assertion."
+    },
+    {
+      "id": "FILE-01",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "FILE-02",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "FILE-03",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "FILE-04",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "FILE-05",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "FILE-06",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "FILE-07",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "CRYPTO-01",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-01 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-02",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "CRYPTO-03",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-03 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-04",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-04 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-05 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-06",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-06 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-07",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "CRYPTO-08",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-08 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-09",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-09 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-10",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-10 satisfied its expected assertion."
+    },
+    {
+      "id": "CRYPTO-11",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check CRYPTO-11 satisfied its expected assertion."
+    },
+    {
+      "id": "DATA-01",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "DATA-02",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check DATA-02 satisfied its expected assertion."
+    },
+    {
+      "id": "DATA-03",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check DATA-03 satisfied its expected assertion."
+    },
+    {
+      "id": "DATA-04",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check DATA-04 satisfied its expected assertion."
+    },
+    {
+      "id": "DATA-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check DATA-05 satisfied its expected assertion."
+    },
+    {
+      "id": "DATA-06",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "DATA-07",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check DATA-07 satisfied its expected assertion."
+    },
+    {
+      "id": "DATA-08",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check DATA-08 satisfied its expected assertion."
+    },
+    {
+      "id": "DATA-09",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check DATA-09 satisfied its expected assertion."
+    },
+    {
+      "id": "LEAK-01",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check LEAK-01 satisfied its expected assertion."
+    },
+    {
+      "id": "LEAK-02",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "LEAK-03",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check LEAK-03 satisfied its expected assertion."
+    },
+    {
+      "id": "LEAK-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check LEAK-04 satisfied its expected assertion."
+    },
+    {
+      "id": "LEAK-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check LEAK-05 satisfied its expected assertion."
+    },
+    {
+      "id": "LEAK-06",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check LEAK-06 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-01",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "BIZ-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-02 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-03",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-03 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-04 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-05 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-06",
+      "status": "fail",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: sandbox assertion failed for BIZ-06."
+    },
+    {
+      "id": "BIZ-07",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-07 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-08",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-08 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-09",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-09 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-10",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-10 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-11",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "BIZ-12",
+      "status": "fail",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: sandbox assertion failed for BIZ-12."
+    },
+    {
+      "id": "BIZ-13",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-13 satisfied its expected assertion."
+    },
+    {
+      "id": "BIZ-14",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check BIZ-14 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-01",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-01 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-02",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "INFRA-03",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-03 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-04",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-04 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-05",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-05 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-06",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-06 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-07",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "INFRA-08",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-08 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-09",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-09 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-10",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check INFRA-10 satisfied its expected assertion."
+    },
+    {
+      "id": "INFRA-11",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check INFRA-11 satisfied its expected assertion."
+    },
+    {
+      "id": "SUPPLY-01",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "SUPPLY-02",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check SUPPLY-02 satisfied its expected assertion."
+    },
+    {
+      "id": "SUPPLY-03",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check SUPPLY-03 satisfied its expected assertion."
+    },
+    {
+      "id": "SUPPLY-04",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check SUPPLY-04 satisfied its expected assertion."
+    },
+    {
+      "id": "SUPPLY-05",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check SUPPLY-05 satisfied its expected assertion."
+    },
+    {
+      "id": "SUPPLY-06",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "SUPPLY-07",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check SUPPLY-07 satisfied its expected assertion."
+    },
+    {
+      "id": "SUPPLY-08",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check SUPPLY-08 satisfied its expected assertion."
+    },
+    {
+      "id": "AVAIL-01",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AVAIL-01 satisfied its expected assertion."
+    },
+    {
+      "id": "AVAIL-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AVAIL-02 satisfied its expected assertion."
+    },
+    {
+      "id": "AVAIL-03",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "AVAIL-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AVAIL-04 satisfied its expected assertion."
+    },
+    {
+      "id": "AVAIL-05",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check AVAIL-05 satisfied its expected assertion."
+    },
+    {
+      "id": "LOG-01",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check LOG-01 satisfied its expected assertion."
+    },
+    {
+      "id": "LOG-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check LOG-02 satisfied its expected assertion."
+    },
+    {
+      "id": "LOG-03",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "LOG-04",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check LOG-04 satisfied its expected assertion."
+    },
+    {
+      "id": "LOG-05",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check LOG-05 satisfied its expected assertion."
+    },
+    {
+      "id": "AI-01",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "AI-02",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "AI-03",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "AI-04",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "AI-05",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "AI-06",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "AI-07",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "AI-08",
+      "status": "not_applicable",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: no AI or upload feature in example scope."
+    },
+    {
+      "id": "ROUTE-01",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check ROUTE-01 satisfied its expected assertion."
+    },
+    {
+      "id": "ROUTE-02",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check ROUTE-02 satisfied its expected assertion."
+    },
+    {
+      "id": "ROUTE-03",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check ROUTE-03 satisfied its expected assertion."
+    },
+    {
+      "id": "ROUTE-04",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check ROUTE-04 satisfied its expected assertion."
+    },
+    {
+      "id": "ROUTE-05",
+      "status": "not_tested",
+      "method": "other",
+      "evidence": "",
+      "reason": "SYNTHETIC: runtime or configuration review pending."
+    },
+    {
+      "id": "ROUTE-06",
+      "status": "pass",
+      "method": "runtime",
+      "evidence": "SYNTHETIC: example fixture check ROUTE-06 satisfied its expected assertion."
+    },
+    {
+      "id": "ROUTE-07",
+      "status": "pass",
+      "method": "static",
+      "evidence": "SYNTHETIC: example fixture check ROUTE-07 satisfied its expected assertion."
+    }
+  ],
+  "findings": [
+    {
+      "id": "CRV-001",
+      "title": "Repeat trial eligibility not enforced",
+      "severity": "high",
+      "test_ids": [
+        "BIZ-06"
+      ],
+      "evidence": "SYNTHETIC: a second sandbox account linked to the same policy-defined identity received a grant.",
+      "impact": "Potential repeated premium access without payment.",
+      "remediation": "Enforce durable, atomic server-side eligibility and review privacy-conscious risk controls.",
+      "retest": "Verify repeat requests are denied and entitlement state remains unchanged."
+    },
+    {
+      "id": "CRV-002",
+      "title": "Optimization cost budget missing",
+      "severity": "medium",
+      "test_ids": [
+        "BIZ-12"
+      ],
+      "evidence": "SYNTHETIC: mock cost budget assertion failed.",
+      "impact": "Unbounded resource cost in the example service.",
+      "remediation": "Enforce per-tenant and global budgets and bounded concurrency.",
+      "retest": "Assert controlled synthetic requests stop at configured quota."
+    }
+  ]
+}

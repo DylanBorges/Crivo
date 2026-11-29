@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.security-audit/
+security-reports/
+.env
+.env.*

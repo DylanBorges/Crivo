@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ARCH-01",
+    "category": "Architecture",
+    "title": "Asset and endpoint inventory",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "ARCH-02",
+    "category": "Architecture",
+    "title": "Threat model and trust boundaries",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "ARCH-03",
+    "category": "Architecture",
+    "title": "Sensitive data classification",
+    "mandatory": false,
+    "runtime_required": false
+  },
+  {
+    "id": "ARCH-04",
+    "category": "Architecture",
+    "title": "Security requirements and risk profile",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "ARCH-05",
+    "category": "Architecture",
+    "title": "Production attack surface and debug features",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INJ-01",
+    "category": "Input and injection",
+    "title": "SQL injection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-02",
+    "category": "Input and injection",
+    "title": "NoSQL injection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-03",
+    "category": "Input and injection",
+    "title": "Reflected XSS",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-04",
+    "category": "Input and injection",
+    "title": "Stored XSS",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-05",
+    "category": "Input and injection",
+    "title": "DOM XSS",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-06",
+    "category": "Input and injection",
+    "title": "Command and code injection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-07",
+    "category": "Input and injection",
+    "title": "Template injection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-08",
+    "category": "Input and injection",
+    "title": "Path traversal and file inclusion",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-09",
+    "category": "Input and injection",
+    "title": "SSRF",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-10",
+    "category": "Input and injection",
+    "title": "XXE",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-11",
+    "category": "Input and injection",
+    "title": "Unsafe deserialization",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-12",
+    "category": "Input and injection",
+    "title": "Prototype pollution",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-13",
+    "category": "Input and injection",
+    "title": "Header injection and HTTP splitting",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-14",
+    "category": "Input and injection",
+    "title": "HTTP parameter ambiguity",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-15",
+    "category": "Input and injection",
+    "title": "Request smuggling and proxy consistency",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-16",
+    "category": "Input and injection",
+    "title": "Cache poisoning and cache key isolation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-17",
+    "category": "Input and injection",
+    "title": "Open redirect",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INJ-18",
+    "category": "Input and injection",
+    "title": "ReDoS and input complexity",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-01",
+    "category": "Authentication",
+    "title": "Password storage and policy",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "AUTH-02",
+    "category": "Authentication",
+    "title": "Login rate limits and credential abuse",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-03",
+    "category": "Authentication",
+    "title": "Account enumeration",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-04",
+    "category": "Authentication",
+    "title": "Password reset and token expiry",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-05",
+    "category": "Authentication",
+    "title": "Email verification policy",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-06",
+    "category": "Authentication",
+    "title": "Admin MFA",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-07",
+    "category": "Authentication",
+    "title": "OAuth OIDC callback and state",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-08",
+    "category": "Authentication",
+    "title": "Authentication bypass",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-09",
+    "category": "Authentication",
+    "title": "Reauthentication for sensitive actions",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AUTH-10",
+    "category": "Authentication",
+    "title": "Default credentials",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "AC-01",
+    "category": "Access control",
+    "title": "Anonymous access to protected resources",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-02",
+    "category": "Access control",
+    "title": "Horizontal object authorization (IDOR/BOLA)",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-03",
+    "category": "Access control",
+    "title": "Vertical function authorization (BFLA)",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-04",
+    "category": "Access control",
+    "title": "Tenant isolation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-05",
+    "category": "Access control",
+    "title": "Property authorization and mass assignment",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-06",
+    "category": "Access control",
+    "title": "Backend RBAC and least privilege",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-07",
+    "category": "Access control",
+    "title": "Admin endpoints",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-08",
+    "category": "Access control",
+    "title": "Permission revocation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AC-09",
+    "category": "Access control",
+    "title": "Private files and exports",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-01",
+    "category": "Sessions",
+    "title": "Session rotation and fixation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-02",
+    "category": "Sessions",
+    "title": "Logout invalidation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-03",
+    "category": "Sessions",
+    "title": "Session expiry",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-04",
+    "category": "Sessions",
+    "title": "Secure HttpOnly SameSite cookies",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-05",
+    "category": "Sessions",
+    "title": "CSRF protection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-06",
+    "category": "Sessions",
+    "title": "JWT signature claims and expiry",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-07",
+    "category": "Sessions",
+    "title": "Refresh rotation and revocation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-08",
+    "category": "Sessions",
+    "title": "Session invalidation after sensitive changes",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SESS-09",
+    "category": "Sessions",
+    "title": "Token storage",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "API-01",
+    "category": "API security",
+    "title": "Request schema validation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-02",
+    "category": "API security",
+    "title": "Response data minimization",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-03",
+    "category": "API security",
+    "title": "Rate and payload limits",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-04",
+    "category": "API security",
+    "title": "HTTP method restrictions",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-05",
+    "category": "API security",
+    "title": "CORS policy",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-06",
+    "category": "API security",
+    "title": "API credential handling",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "API-07",
+    "category": "API security",
+    "title": "Webhook signature and replay",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-08",
+    "category": "API security",
+    "title": "External API response validation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-09",
+    "category": "API security",
+    "title": "GraphQL depth and cost",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-10",
+    "category": "API security",
+    "title": "WebSocket authentication and authorization",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "API-11",
+    "category": "API security",
+    "title": "Deprecated endpoints and inventory",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "FILE-01",
+    "category": "File handling",
+    "title": "File content and extension validation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "FILE-02",
+    "category": "File handling",
+    "title": "Upload size limits",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "FILE-03",
+    "category": "File handling",
+    "title": "Non-executable isolated storage",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "FILE-04",
+    "category": "File handling",
+    "title": "Filename and path normalization",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "FILE-05",
+    "category": "File handling",
+    "title": "Malware scanning policy",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "FILE-06",
+    "category": "File handling",
+    "title": "Archive and decompression limits",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "FILE-07",
+    "category": "File handling",
+    "title": "SVG active content and download headers",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-01",
+    "category": "Cryptography and browser",
+    "title": "HTTPS and TLS configuration",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-02",
+    "category": "Cryptography and browser",
+    "title": "Secrets and key management",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "CRYPTO-03",
+    "category": "Cryptography and browser",
+    "title": "Strong cryptographic primitives and randomness",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "CRYPTO-04",
+    "category": "Cryptography and browser",
+    "title": "Sensitive data encryption at rest",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "CRYPTO-05",
+    "category": "Cryptography and browser",
+    "title": "CSP and script sources",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-06",
+    "category": "Cryptography and browser",
+    "title": "HSTS",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-07",
+    "category": "Cryptography and browser",
+    "title": "Frame protection and clickjacking",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-08",
+    "category": "Cryptography and browser",
+    "title": "MIME sniffing protection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-09",
+    "category": "Cryptography and browser",
+    "title": "Referrer and permissions policy",
+    "mandatory": false,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-10",
+    "category": "Cryptography and browser",
+    "title": "Sensitive response caching",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "CRYPTO-11",
+    "category": "Cryptography and browser",
+    "title": "Cross-origin isolation where needed",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "DATA-01",
+    "category": "Data and privacy",
+    "title": "Database network restrictions and least privilege",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "DATA-02",
+    "category": "Data and privacy",
+    "title": "Database transport security",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "DATA-03",
+    "category": "Data and privacy",
+    "title": "Data integrity and migrations",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "DATA-04",
+    "category": "Data and privacy",
+    "title": "Backup confidentiality",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "DATA-05",
+    "category": "Data and privacy",
+    "title": "Restore test",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "DATA-06",
+    "category": "Data and privacy",
+    "title": "Personal data minimization and retention",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "DATA-07",
+    "category": "Data and privacy",
+    "title": "Deletion and export policy",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "DATA-08",
+    "category": "Data and privacy",
+    "title": "Privacy of location and identifiers",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "DATA-09",
+    "category": "Data and privacy",
+    "title": "No real data in unsafe test environments",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "LEAK-01",
+    "category": "Information exposure",
+    "title": "Repository and history secrets",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "LEAK-02",
+    "category": "Information exposure",
+    "title": "Public env files and git metadata",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LEAK-03",
+    "category": "Information exposure",
+    "title": "Debug errors and stack traces",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LEAK-04",
+    "category": "Information exposure",
+    "title": "Public backups and directory listing",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LEAK-05",
+    "category": "Information exposure",
+    "title": "Frontend keys and source maps",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LEAK-06",
+    "category": "Information exposure",
+    "title": "Sensitive URL browser storage and logs",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "BIZ-01",
+    "category": "Business logic",
+    "title": "Server-side pricing and discounts",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-02",
+    "category": "Business logic",
+    "title": "Order quantity and workflow transitions",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-03",
+    "category": "Business logic",
+    "title": "Coupon and promotion eligibility",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-04",
+    "category": "Business logic",
+    "title": "Duplicate transaction prevention",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-05",
+    "category": "Business logic",
+    "title": "Trial eligibility and durable history",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-06",
+    "category": "Business logic",
+    "title": "Repeat trial across policy-linked accounts",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-07",
+    "category": "Business logic",
+    "title": "Trial start concurrency",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-08",
+    "category": "Business logic",
+    "title": "Trial expiry and server-side premium access",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-09",
+    "category": "Business logic",
+    "title": "Payment state and entitlement consistency",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-10",
+    "category": "Business logic",
+    "title": "Webhook idempotency and ordering",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-11",
+    "category": "Business logic",
+    "title": "Cancellation refund and renewal",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-12",
+    "category": "Business logic",
+    "title": "Expensive operation quotas and cost limits",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-13",
+    "category": "Business logic",
+    "title": "Account deletion and entitlement history",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "BIZ-14",
+    "category": "Business logic",
+    "title": "Race conditions in business operations",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "INFRA-01",
+    "category": "Infrastructure and deployment",
+    "title": "Network exposure and firewall",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-02",
+    "category": "Infrastructure and deployment",
+    "title": "Server and runtime patching",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-03",
+    "category": "Infrastructure and deployment",
+    "title": "Cloud IAM least privilege",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-04",
+    "category": "Infrastructure and deployment",
+    "title": "Public object storage",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-05",
+    "category": "Infrastructure and deployment",
+    "title": "DNS and subdomain lifecycle",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-06",
+    "category": "Infrastructure and deployment",
+    "title": "Environment separation and preview protection",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-07",
+    "category": "Infrastructure and deployment",
+    "title": "Container image and runtime hardening",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-08",
+    "category": "Infrastructure and deployment",
+    "title": "Reverse proxy and CDN configuration",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-09",
+    "category": "Infrastructure and deployment",
+    "title": "Infrastructure as code configuration",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-10",
+    "category": "Infrastructure and deployment",
+    "title": "Production environment secrets",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "INFRA-11",
+    "category": "Infrastructure and deployment",
+    "title": "Rollback verification",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "SUPPLY-01",
+    "category": "Supply chain and CI/CD",
+    "title": "Direct and transitive CVEs",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "SUPPLY-02",
+    "category": "Supply chain and CI/CD",
+    "title": "Lockfile integrity and trusted registries",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "SUPPLY-03",
+    "category": "Supply chain and CI/CD",
+    "title": "Malicious package and typosquatting review",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "SUPPLY-04",
+    "category": "Supply chain and CI/CD",
+    "title": "SBOM and dependency inventory",
+    "mandatory": false,
+    "runtime_required": false
+  },
+  {
+    "id": "SUPPLY-05",
+    "category": "Supply chain and CI/CD",
+    "title": "Branch protection and review",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "SUPPLY-06",
+    "category": "Supply chain and CI/CD",
+    "title": "CI token privileges and secret isolation",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "SUPPLY-07",
+    "category": "Supply chain and CI/CD",
+    "title": "Workflow and artifact integrity",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "SUPPLY-08",
+    "category": "Supply chain and CI/CD",
+    "title": "Deployment approval and security gate",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "AVAIL-01",
+    "category": "Availability",
+    "title": "Bounded load and resource consumption",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AVAIL-02",
+    "category": "Availability",
+    "title": "Timeouts and concurrency limits",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AVAIL-03",
+    "category": "Availability",
+    "title": "External dependency failure recovery",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AVAIL-04",
+    "category": "Availability",
+    "title": "Abuse and DoS mitigation",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AVAIL-05",
+    "category": "Availability",
+    "title": "Queue isolation and retry limits",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LOG-01",
+    "category": "Monitoring",
+    "title": "Failed auth and administrative event logging",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LOG-02",
+    "category": "Monitoring",
+    "title": "Sensitive data redaction",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LOG-03",
+    "category": "Monitoring",
+    "title": "Log integrity and injection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LOG-04",
+    "category": "Monitoring",
+    "title": "Alert delivery test",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "LOG-05",
+    "category": "Monitoring",
+    "title": "Retention and incident response readiness",
+    "mandatory": false,
+    "runtime_required": false
+  },
+  {
+    "id": "AI-01",
+    "category": "AI and agents",
+    "title": "Direct and indirect prompt injection",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AI-02",
+    "category": "AI and agents",
+    "title": "Sensitive data leakage across users",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AI-03",
+    "category": "AI and agents",
+    "title": "Untrusted output handling",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AI-04",
+    "category": "AI and agents",
+    "title": "Tool permission and excessive agency",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AI-05",
+    "category": "AI and agents",
+    "title": "RAG retrieval and tenant boundaries",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AI-06",
+    "category": "AI and agents",
+    "title": "Poisoned knowledge and model supply chain",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AI-07",
+    "category": "AI and agents",
+    "title": "Token and cost budgets",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "AI-08",
+    "category": "AI and agents",
+    "title": "System prompt exposure impact",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "ROUTE-01",
+    "category": "Route optimization",
+    "title": "Route and saved address ownership",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "ROUTE-02",
+    "category": "Route optimization",
+    "title": "Export and share authorization",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "ROUTE-03",
+    "category": "Route optimization",
+    "title": "Server-side maximum stops and job limits",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "ROUTE-04",
+    "category": "Route optimization",
+    "title": "Map API key restrictions and spend alerts",
+    "mandatory": true,
+    "runtime_required": false
+  },
+  {
+    "id": "ROUTE-05",
+    "category": "Route optimization",
+    "title": "Queue job ownership",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "ROUTE-06",
+    "category": "Route optimization",
+    "title": "Geocoding input validation and cost controls",
+    "mandatory": true,
+    "runtime_required": true
+  },
+  {
+    "id": "ROUTE-07",
+    "category": "Route optimization",
+    "title": "Location data retention and privacy",
+    "mandatory": true,
+    "runtime_required": false
+  }
+]
