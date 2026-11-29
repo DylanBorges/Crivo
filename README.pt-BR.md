@@ -4,27 +4,50 @@
 
 Skill de AppSec para auditoria pré-deploy de aplicações web, APIs e SaaS. Contém 153 controles em 17 áreas, instruções para agentes, critérios de aprovação e dashboard HTML offline. A IA executa os testes conforme o acesso e as ferramentas disponíveis; o script calcula indicadores e gera o relatório. Não é um scanner autônomo ou uma certificação.
 
-## Instalação interativa (v0.2)
+[English](README.md) · [Dashboard de exemplo (sintético)](examples/dashboard.html) · [Instruções da skill](SKILL.md) · [Changelog](CHANGELOG.md)
 
-Extraia o ZIP. No terminal, dentro do projeto que será auditado, execute:
+## Instalação
+
+### Instalador interativo offline
+
+Clone este repositório ou extraia o pacote e execute o instalador a partir da pasta do projeto que será auditado:
+
+```sh
+git clone https://github.com/DylanBorges/Crivo.git
+python3 Crivo/install.py
+```
+
+Se preferir executar a partir de uma pasta local extraída:
 
 ```sh
 python3 /caminho/crivo/install.py
 ```
 
-Escolha os agentes, o escopo (projeto ou global), confira os destinos e confirme. O instalador offline não sobrescreve instalações anteriores nem baixa ferramentas. No Windows, use `py -3` se necessário. Para atualizar, faça backup ou mova a instalação anterior antes de executar novamente.
+Escolha os agentes, o escopo (projeto ou global), confira os destinos e confirme. O instalador offline não sobrescreve instalações anteriores, não baixa ferramentas e não usa a rede. No Windows, use `py -3` ou `python` se necessário.
+
+### Via Vercel Skills CLI
 
 Se preferir o gerenciador de skills da Vercel, com Node.js:
+
+```sh
+npx skills add DylanBorges/Crivo --skill crivo
+```
+
+Para instalar a partir de um diretório local:
 
 ```sh
 npx skills add /caminho/crivo
 ```
 
-Depois de enviar os arquivos da skill ao [repositório oficial](https://github.com/DylanBorges/Crivo), use `npx skills add DylanBorges/Crivo --skill crivo`. O CLI externo pode usar rede e gravar seus próprios metadados; confira a versão antes de executar.
+O CLI externo pode usar rede e gravar seus próprios metadados; omita `-y` para manter a seleção interativa e confira a versão antes de executar.
 
-## Instalação manual
+### Instalação manual
 
-Copie a pasta inteira `crivo` para o diretório de skills do agente (por exemplo, `.agents/skills/` no Codex ou `.claude/skills/` no Claude Code). Consulte a documentação atual do cliente. Em agentes sem suporte nativo, forneça `SKILL.md` e os arquivos referenciados. Python 3.9+ é necessário para o relatório visual. Não há instalação automática de scanners.
+Copie os arquivos da skill (`SKILL.md`, `LICENSE`, `references/` e `scripts/`) para uma pasta `crivo/` dentro do diretório de skills do agente (por exemplo, `.agents/skills/crivo/` no Codex ou `.claude/skills/crivo/` no Claude Code). Consulte a documentação atual do cliente. Em agentes sem suporte nativo, forneça `SKILL.md` e os arquivos referenciados. Python 3.9+ é necessário para o relatório visual. Não há instalação automática de scanners.
+
+### Atualização e migração
+
+Para atualizar, faça backup ou mova a instalação anterior antes de executar o instalador novamente. Se você instalou a versão anterior com o nome antigo, faça um backup e mova essa pasta para fora do diretório de skills ativas para evitar duplicidade. O Crivo não remove instalações existentes automaticamente.
 
 ## Prompt
 
@@ -52,7 +75,4 @@ Abra `examples/dashboard.html` no navegador. O exemplo é fictício e não repre
 - INCOMPLETE: controles aplicáveis sem verificação.
 - GO: critérios satisfeitos no escopo declarado; não é garantia de segurança ou autorização de deploy.
 
-A skill inclui controles de abuso de trial, autorização de plano Pro, pagamentos, webhooks, limites de custo e proteção de rotas/localização. Utilize somente sistemas próprios ou explicitamente autorizados. Não divulgue relatórios reais sem sanitização. Leia o README em inglês para detalhes e limitações. Licença MIT.
-
-
-Se você instalou a versão anterior com o nome antigo, faça um backup e mova essa pasta para fora do diretório de skills ativas para evitar duplicidade. O Crivo não remove instalações existentes automaticamente.
+A skill inclui controles de abuso de trial, autorização de plano Pro, pagamentos, webhooks, limites de custo e proteção de rotas/localização. Utilize somente sistemas próprios ou explicitamente autorizados. Não divulgue relatórios reais sem sanitização. Leia o [README em inglês](README.md) para detalhes e limitações. Licença MIT ([LICENSE](LICENSE)).

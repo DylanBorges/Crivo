@@ -1,6 +1,10 @@
 __pycache__/
 *.pyc
+*.egg-info/
+.venv/
 .security-audit/
 security-reports/
 .env
 .env.*
+.DS_Store
+Thumbs.db

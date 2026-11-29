@@ -1,7 +1,7 @@
 import copy, json, pathlib, sys, unittest
 ROOT=pathlib.Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from render_report import evaluate, render
-CAT=json.loads((ROOT/'references/catalog.json').read_text());DEMO=json.loads((ROOT/'examples/report.json').read_text())
+CAT=json.loads((ROOT/'references/catalog.json').read_text(encoding='utf-8'));DEMO=json.loads((ROOT/'examples/report.json').read_text(encoding='utf-8'))
 class TestReport(unittest.TestCase):
     def fresh(self):return copy.deepcopy(DEMO)
     def good(self):
