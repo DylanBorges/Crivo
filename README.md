@@ -1,134 +1,178 @@
 # Crivo
 
-**Build. Audit. Secure.**
+**Desenvolva. Audite. Proteja.**
 
-**Evidence-driven AppSec reviews for AI-assisted software development.**
+**Auditoria de AppSec orientada a evidências para o desenvolvimento de software assistido por IA.**
 
-Agent Skill · 153 baseline controls · 17 domains · Offline HTML dashboard · MIT
+Skill para Agentes · 153 controles base · 17 domínios · Dashboard HTML offline · Licença MIT
 
-Crivo guides an AI coding agent through an authorized pre-deployment audit of web apps, APIs and SaaS projects. It adapts to the stack, tracks evidence and produces a reproducible release recommendation. It includes business logic and subscription abuse checks alongside conventional web security. The agent executes the audit with its available tools; the bundled Python program only validates and renders results. It is not a standalone pentesting engine or security certification.
+[English version](README.en.md) · [Dashboard de exemplo (sintético)](examples/dashboard.html) · [Instruções da skill](SKILL.md) · [Changelog](CHANGELOG.md)
 
-[Example dashboard (synthetic)](examples/dashboard.html) · [Skill instructions](SKILL.md) · [Changelog](CHANGELOG.md) · [Português](README.pt-BR.md)
+---
 
-## What it does
+## O que é o Crivo?
 
-- Maps architecture, trust boundaries, endpoints, roles and sensitive flows.
-- Guides SAST, SCA, secret scanning, controlled runtime tests and manual review, where available and authorized.
-- Covers billing, trial eligibility, paid entitlements, quotas, tenant isolation, cloud, CI/CD, AI and route optimization.
-- Distinguishes verified passes, confirmed failures, blocked, untested and inapplicable checks.
-- Computes coverage, verified pass rate and readiness independently of the agent; blocks GO for mandatory failures, critical/high findings or incomplete applicable tests.
-- Generates a responsive offline HTML report with domain bars, severity chart, remediation priorities and expandable evidence inventory. No external JavaScript, network calls or dependencies beyond Python 3.9+.
+### O Significado do Nome
+No sentido literal, **crivo** é uma peneira fina ou filtro utilizado para separar o material puro de impurezas, resíduos e imperfeições. Na língua portuguesa, a consagrada expressão ***"passar pelo crivo"*** significa submeter algo a um exame rigoroso, minucioso e criterioso antes de conceder aprovação final.
 
-## Install
+### No Contexto de Software
+No desenvolvimento de software e segurança de aplicações (AppSec), o **Crivo** é exatamente essa barreira de qualidade: uma **skill para agentes de programação com IA** (como Antigravity, Codex, Claude Code e Gemini CLI) projetada para atuar como um **auditor de segurança e portão de prontidão pré-deploy** (*readiness gate*).
 
-### Interactive terminal installation
+Ele não deixa código passar para produção sem antes ser filtrado através de uma análise profunda de vulnerabilidades convencionais (OWASP) e de regras críticas de negócio (lógica de assinaturas, abuso de períodos de teste gratuito, isolamento entre clientes, etc.).
 
-Clone this repository or extract the release package, then run the installer from your target project:
+---
+
+## O que a ferramenta faz
+
+- **Mapeamento de arquitetura:** Identifica limites de confiança (*trust boundaries*), rotas públicas e autenticadas, modelos de permissão (RBAC/ABAC) e fluxos financeiros sensíveis.
+- **Verificações estáticas e de dependências:** Orienta a execução de SAST (análise estática de código), SCA (vulnerabilidades em bibliotecas de terceiros) e varredura de segredos e chaves de API expostas.
+- **Lógica de negócio e abuso de SaaS:** Verifica elegibilidade de trials, aplicação de planos Pro no backend, idempotência de webhooks, limites de concorrência e quotas de APIs de terceiros dispendiosas.
+- **Diferenciação clara de status:** Classifica cada controle em `pass` (aprovado com evidência), `fail` (reprovado com evidência), `blocked` (bloqueado por falta de acesso), `not_tested` (não executado) e `not_applicable` (justificado).
+- **Cálculo independente de prontidão:** O script Python auxiliar calcula a cobertura, taxa de aprovação e emite o veredito final (`GO`, `NO-GO` ou `INCOMPLETE`), impedindo que a IA aprove releases com falhas mandatórias ou testes incompletos.
+- **Relatório visual offline:** Gera um painel responsivo em HTML com gráficos por severidade e domínio, lista de pendências prioritárias e inventário completo de evidências — sem requisições de rede, sem dependências externas e usando apenas a biblioteca padrão do Python 3.9+.
+
+---
+
+## Instalação
+
+### 1. Instalador interativo no terminal
+
+Clone este repositório ou extraia o pacote e execute o instalador dentro do diretório do seu projeto:
 
 ```sh
 git clone https://github.com/DylanBorges/Crivo.git
 python3 Crivo/install.py
 ```
 
-Or run it from an extracted local folder:
+Ou execute a partir de uma pasta local extraída:
 
 ```sh
-python3 /path/to/crivo/install.py
+python3 /caminho/para/crivo/install.py
 ```
 
-Select agents, project/global scope, review destinations and confirm. The offline installer does not overwrite existing installations, install scanners or use the network. For another agent, choose a custom skills directory. On Windows use `py -3` or `python` instead of `python3` if needed.
+O instalador permite escolher os agentes desejados, o escopo (somente este projeto ou global para todo o PC) e confirma o plano antes da cópia. Ele é 100% offline, seguro e não sobrescreve instalações existentes. No Windows, use `py -3` ou `python` se preferir.
 
-### Via Vercel Skills CLI
+### 2. Via Vercel Skills CLI
 
-With Node.js and the [Vercel Skills CLI](https://github.com/vercel-labs/skills):
+Caso possua Node.js e o [Skills CLI](https://github.com/vercel-labs/skills):
 
 ```sh
 npx skills add DylanBorges/Crivo --skill crivo
 ```
 
-Or from a local folder:
+Ou a partir de uma pasta local:
 
 ```sh
-npx skills add /path/to/crivo
+npx skills add /caminho/para/crivo
 ```
 
-Omit `-y` to retain interactive selection. The external CLI may use the network and write its own metadata. Review its package/version before running.
+### 3. Instalação manual
 
-### Manual installation
+Copie o payload da skill (`SKILL.md`, `LICENSE`, a pasta `references/` e a pasta `scripts/`) para dentro de uma pasta `crivo/` no diretório de skills do seu agente:
+- **Antigravity / Codex (projeto):** `.agents/skills/crivo/`
+- **Antigravity (global):** `~/.gemini/config/skills/crivo/`
+- **Codex (global compartilhado):** `~/.agents/skills/crivo/`
+- **Claude Code:** `.claude/skills/crivo/` (projeto) ou `~/.claude/skills/crivo/` (global)
 
-Copy the skill payload (`SKILL.md`, `LICENSE`, `references/`, and `scripts/`) into a `crivo/` folder inside a skill directory supported by your agent. For example, project-level `.agents/skills/crivo/` for Codex or `.claude/skills/crivo/` for Claude Code; check your client's current documentation. Other clients may require a different location or manual skill registration. Keep the folder name unchanged. Generic agents without native skill support can read `SKILL.md` and its relative references manually, subject to their filesystem/shell capabilities.
+### Atualização e migração
 
-This follows the open [Agent Skills specification](https://agentskills.io/specification). Compatibility with every client is not guaranteed or tested. No scanner is installed automatically. Only run on owned or explicitly authorized systems; default is read-only local review.
+Para atualizar para uma nova versão, faça backup ou renomeie a pasta da instalação anterior antes de executar o instalador. O Crivo não remove arquivos anteriores silenciosamente.
 
-### Upgrading and migrating
+---
 
-To update, back up or move the previous skill folder first, then rerun the installer. If you previously installed the skill under its old name, move that folder out of the active skills directory after backing it up to avoid duplicate skills. Crivo does not remove existing installations automatically.
+## Como usar
 
-## Use
+No chat com seu agente de IA (Antigravity, Codex, Claude, etc.), utilize o seguinte comando/prompt:
 
-Ask the agent:
+> Use a skill Crivo para auditar este repositório antes do deploy. Inicie com uma análise estática em modo somente leitura. Mapeie a arquitetura e os controles aplicáveis, verifique segredos, dependências e regras de autorização/negócio. Registre evidências e limitações para cada controle. Não faça alterações no código nem execute deploy. Gere o arquivo de resultados JSON e o dashboard HTML em uma pasta privada. Se houver ambiente de homologação autorizado e seguro, realize testes dinâmicos apenas dentro do escopo permitido.
 
-> Use Crivo to audit this repository before deployment. Start with read-only review. Identify architecture and applicable controls, use existing authorized test tools, and report evidence and missing coverage. Do not change code or deploy. Generate the JSON and HTML reports in a private directory. Dynamic tests are limited to the authorized sandbox after scope is established.
+### Para testar o dashboard de exemplo:
 
-To preview the synthetic report, from the skill root:
+Na raiz deste repositório:
 
 ```sh
 python3 scripts/render_report.py examples/report.json examples/dashboard.html
 python3 -m unittest discover -s tests -v
 ```
 
-Open `examples/dashboard.html` in a browser. In GitHub's source view the HTML may not render; download it or open locally. Never reuse demo results as audit evidence.
+Abra `examples/dashboard.html` em qualquer navegador para visualizar o painel gerado com dados sintéticos de demonstração.
 
-For actual audit results:
+---
 
-```sh
-python3 scripts/render_report.py /path/to/private/results.json /path/to/private/dashboard.html
-```
+## Protocolo de Aprovação Humana Mandatório
 
-## Mandatory approval before remediation
+O Crivo adota uma filosofia de segurança estrita: **o auditor não altera o sistema sem autorização prévia e numerada.**
 
-Audit first, then present numbered `FIX-xxx` proposals with affected files, risks, validation and rollback. Stop and wait for explicit approval of the current plan or selected IDs. Never silently edit the project, install tools, migrate data, commit, push or deploy. See [approval protocol](references/approval.md). This is an agent instruction, not a technical sandbox; configure the host agent to require write/command approval as well.
+Mesmo que você diga *"audite e corrija tudo"*, o agente deve:
+1. Executar a auditoria e identificar as falhas.
+2. Apresentar um plano de remediação estruturado com identificadores únicos (ex: `FIX-001`, `FIX-002`), detalhando arquivos afetados, impacto, riscos operacionais, forma de validação e estratégia de rollback.
+3. **Parar a execução** e aguardar sua resposta autorizando expressamente quais itens podem ser implementados.
+4. Nenhuma alteração de código, migração de banco, deploy ou instalação de ferramentas pode ser realizada sem o seu aval explícito para aquele conjunto de correções.
 
-## Scoring
+Consulte o [protocolo detalhado de aprovação](references/approval.md) para mais detalhes.
 
-Readiness = passed/applicable. Coverage = executed/applicable. Verified pass rate = passed/executed. Equal-weight controls are a transparent heuristic, not CVSS, a compliance percentage or security probability. NO-GO for confirmed critical/high findings or any mandatory failure; INCOMPLETE when applicable controls are unverified; GO only for the declared scope when gate criteria are met. Review lower nonmandatory findings and scope limitations before any real release.
+---
 
-## Structure
+## Pontuação e Veredito (Readiness Gate)
+
+- **Prontidão (Readiness):** `Aprovados / Aplicáveis`
+- **Cobertura (Coverage):** `Executados / Aplicáveis`
+- **Taxa de aprovação verificada:** `Aprovados / Executados`
+
+### Critérios do Portão:
+- **`NO-GO`**: Emitido se houver qualquer falha em controle obrigatório (*mandatory*) ou se for identificada qualquer vulnerabilidade de severidade crítica ou alta.
+- **`INCOMPLETE`**: Emitido quando ainda existem controles aplicáveis que não foram verificados ou testados.
+- **`GO`**: Recomendação emitida apenas quando todos os controles aplicáveis do escopo foram executados com sucesso e sem bloqueadores. *(Nota: O veredito GO é uma recomendação técnica de prontidão para o escopo avaliado, não uma garantia absoluta de ausência de falhas nem uma autorização automática de deploy).*
+
+---
+
+## Estrutura do Repositório
 
 ```text
 Crivo/
-  SKILL.md
-  install.py
-  README.md
-  README.pt-BR.md
-  CHANGELOG.md
-  LICENSE
-  .gitignore
-  .gitattributes
+  SKILL.md                     # Instruções do fluxo de trabalho e metadados da skill
+  install.py                   # Instalador interativo offline para múltiplos agentes
+  README.md                    # Documentação principal em Português (PT-BR)
+  README.en.md                 # Documentação em Inglês (English)
+  CHANGELOG.md                 # Registro histórico de versões e mudanças
+  LICENSE                      # Licença MIT
+  .gitignore                   # Arquivos ignorados pelo Git
+  .gitattributes               # Padronização de quebras de linha e codificação
   .github/
-    workflows/ci.yml
+    workflows/ci.yml           # Pipeline de testes e integração contínua (GitHub Actions)
   references/
-    approval.md
-    business-logic.md
-    catalog.json
-    execution.md
-    report-format.md
+    approval.md                # Protocolo de aprovação humana e máquina de estados
+    business-logic.md          # Guia de testes de lógica de negócio e abuso de SaaS
+    catalog.json               # Catálogo base com 153 controles em 17 domínios
+    execution.md               # Playbook de execução, modelagem de ameaças e escopo
+    report-format.md           # Esquema e contrato de dados do relatório JSON
   scripts/
-    render_report.py
+    render_report.py           # Validador de métricas e gerador de dashboard HTML offline
   examples/
-    report.json
-    dashboard.html
+    report.json                # Exemplo sintético de auditoria
+    dashboard.html             # Painel HTML gerado a partir do exemplo sintético
   tests/
-    test_install.py
-    test_report.py
+    test_install.py            # Testes unitários do instalador
+    test_report.py             # Testes unitários do gerador e validador de relatórios
 ```
 
-## Standards and limitations
+---
 
-Inspired by [OWASP ASVS 5.0](https://asvs.owasp.org/), [WSTG](https://owasp.org/www-project-web-security-testing-guide/), [API Security Top 10](https://api-security.owasp.org/), [GenAI Security](https://genai.owasp.org/) and [NIST SSDF](https://csrc.nist.gov/projects/ssdf). The catalog is original and not an exhaustive ASVS mapping. The renderer validates the structure, not the truth of submitted evidence. Human review, valid applicability decisions, real tests and deployment-specific verification remain necessary.
+## Padrões de Referência e Limitações
 
-## Contributing
+Inspirado nas melhores práticas da indústria:
+- [OWASP ASVS 5.0](https://asvs.owasp.org/) (Application Security Verification Standard)
+- [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/) (Web Security Testing Guide)
+- [OWASP API Security Top 10](https://api-security.owasp.org/)
+- [OWASP GenAI Security](https://genai.owasp.org/)
+- [NIST SSDF](https://csrc.nist.gov/projects/ssdf) (Secure Software Development Framework)
 
-Propose new controls with stable IDs, expected security property and evidence requirements. Add regression tests for renderer changes; use synthetic fixtures only. Never include live secrets, personal information, private vulnerabilities or customer routes in pull requests. Report security defects privately to the repository maintainer rather than publishing sensitive evidence.
+O Crivo é um framework de apoio e validação metodológica. O validador atesta a consistência estrutural e a integridade das métricas do relatório; a autenticidade e profundidade das evidências dependem da execução cuidadosa do revisor e das ferramentas utilizadas.
 
-MIT. See [LICENSE](LICENSE).
+---
+
+## Contribuição
+
+Propostas de novos controles, melhorias no relatório e testes de regressão são bem-vindas. Abra uma issue ou envie um Pull Request mantendo o estilo de código e testes com dados sintéticos. Nunca inclua credenciais reais, rotas proprietárias ou dados pessoais em contribuições.
+
+Licença [MIT](LICENSE).
